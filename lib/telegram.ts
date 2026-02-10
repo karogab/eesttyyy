@@ -24,7 +24,12 @@ export async function sendTelegramMessage(
 }
 
 export function formatLeadMessage(data: {
-  name?: string;
+  firstName: string;
+  lastName: string;
+  title?: string;
+  relationship: string;
+  email: string;
+  phone: string;
   tiktok: string;
   instagram: string;
   telegram: string;
@@ -32,7 +37,13 @@ export function formatLeadMessage(data: {
   const lines = [
     "New Lead",
     "",
-    `Name: ${data.name?.trim() || "—"}`,
+    `First Name: ${data.firstName}`,
+    `Last Name: ${data.lastName}`,
+    `Title: ${data.title?.trim() || "—"}`,
+    `Relationship: ${data.relationship}`,
+    `Email: ${data.email}`,
+    `Phone: ${data.phone}`,
+    "",
     `TikTok: @${data.tiktok}`,
     `Instagram: @${data.instagram}`,
     `Telegram: @${data.telegram}`,

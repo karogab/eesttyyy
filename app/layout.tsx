@@ -1,16 +1,11 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
-
-const cormorant = Cormorant_Garamond({
-  variable: "--font-display",
-  subsets: ["latin", "cyrillic"],
-  weight: ["300", "400", "500", "600"],
-});
 
 const inter = Inter({
   variable: "--font-sans",
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
@@ -27,7 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${cormorant.variable} ${inter.variable} font-sans antialiased`}
+        className={`${inter.variable} font-sans antialiased bg-white text-black`}
       >
         {children}
       </body>

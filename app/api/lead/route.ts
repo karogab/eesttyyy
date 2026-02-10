@@ -56,7 +56,12 @@ export async function POST(req: Request) {
   }
 
   const text = formatLeadMessage({
-    name: data.name,
+    firstName: data.firstName,
+    lastName: data.lastName,
+    title: data.title,
+    relationship: data.relationship,
+    email: data.email,
+    phone: data.phone,
     tiktok: data.tiktok,
     instagram: data.instagram,
     telegram: data.telegram,
